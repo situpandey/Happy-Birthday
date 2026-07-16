@@ -1,0 +1,1 @@
+Add your music file as birthday.mp3 in the same folder before uploading to GitHub Pages.
